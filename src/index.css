@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 30% 7%;
+    --foreground: 216 20% 92%;
+
+    --card: 216 28% 15%;
+    --card-foreground: 216 20% 92%;
+
+    --popover: 216 28% 15%;
+    --popover-foreground: 216 20% 92%;
+
+    --primary: 186 100% 50%;
+    --primary-foreground: 220 30% 7%;
+
+    --secondary: 122 39% 49%;
+    --secondary-foreground: 220 30% 7%;
+
+    --muted: 218 30% 12%;
+    --muted-foreground: 218 15% 65%;
+
+    --accent: 186 100% 50%;
+    --accent-foreground: 220 30% 7%;
+
+    --destructive: 0 82% 66%;
+    --destructive-foreground: 0 0% 100%;
+
+    --warning: 45 100% 51%;
+    --warning-foreground: 220 30% 7%;
+
+    --success: 122 39% 49%;
+    --success-foreground: 220 30% 7%;
+
+    --border: 218 25% 18%;
+    --input: 218 25% 18%;
+    --ring: 186 100% 50%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 218 30% 10%;
+    --sidebar-foreground: 216 20% 92%;
+    --sidebar-primary: 186 100% 50%;
+    --sidebar-primary-foreground: 220 30% 7%;
+    --sidebar-accent: 218 28% 15%;
+    --sidebar-accent-foreground: 216 20% 92%;
+    --sidebar-border: 218 25% 18%;
+    --sidebar-ring: 186 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer utilities {
+  .glow-cyan {
+    box-shadow: 0 0 20px hsl(186 100% 50% / 0.15), 0 0 40px hsl(186 100% 50% / 0.05);
+  }
+
+  .glow-cyan-sm {
+    box-shadow: 0 0 10px hsl(186 100% 50% / 0.1);
+  }
+
+  .card-industrial {
+    @apply bg-card rounded-xl border border-border/50 p-5;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.3);
+  }
+
+  .text-gradient-cyan {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-[hsl(186,100%,50%)] to-[hsl(186,80%,70%)];
+  }
+}
